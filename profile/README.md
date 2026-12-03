@@ -1,4 +1,9 @@
-<h1 align="center">BRLynk</h1>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/BRLynk-Stablecoin/.github/raw/main/profile/brlynk-horizontal-dark.png">
+    <img src="brlynk-horizontal.png" alt="BRLynk" height="72">
+  </picture>
+</p>
 
 <p align="center">
   <strong>A stablecoin pegged 1:1 to the Brazilian real.</strong><br/>
